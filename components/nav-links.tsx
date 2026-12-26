@@ -3,17 +3,17 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-const links = [
-  { href: "/products", label: "Products" },
-  { href: "/about", label: "About" },
-  { href: "/contact", label: "Contact" },
-];
-
-export function NavLinks() {
+export function NavLinks({
+  label: navLabel,
+  links,
+}: {
+  label: string;
+  links: { href: string; label: string }[];
+}) {
   const pathname = usePathname();
   return (
-    <nav aria-label="Main">
-      <ul className="flex gap-4 text-base font-semibold sm:gap-8 sm:text-lg">
+    <nav aria-label={navLabel}>
+      <ul className="flex gap-6 text-lg font-semibold sm:gap-8">
         {links.map(({ href, label }) => (
           <li key={href}>
             <Link

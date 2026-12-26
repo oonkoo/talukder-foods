@@ -3,40 +3,29 @@ import Image from "next/image";
 import Link from "next/link";
 import { ActionLink } from "@/components/action-link";
 import { TradeBand } from "@/components/trade-band";
+import { getDictionary } from "@/lib/dictionaries";
+import { localePath, type Locale } from "@/lib/i18n";
 import { heroProducts } from "@/lib/products";
 
-const milestones = [
-  {
-    year: "1981",
-    text: "We start out as a family-run bakery in Hazaribagh.",
-  },
-  {
-    year: "1986",
-    text: "We move to Mirpur, Dhaka, and set up our own factory, Talukder Bread and Biscuit Factory.",
-  },
-  {
-    year: "2013",
-    text: "We open our own retail outlets under the Talukder Foods name.",
-  },
-];
-
-export default function Home() {
+export function HomePage({ lang }: { lang: Locale }) {
+  const t = getDictionary(lang);
   return (
     <>
-      <section className="overflow-hidden bg-butter text-primary">
+      <section className="pattern pattern-under-header bg-butter text-primary">
         <div className="page-wrap pt-6 sm:pt-8">
-          <h1 className="max-w-[17ch] text-[clamp(2.9rem,6.4vw,5.5rem)] leading-[0.95]">
-            Everyday family favourites from Bangladesh
+          <h1 className="max-w-[17ch] text-[clamp(2.9rem,6.4vw,5.5rem)] leading-[0.95] lang-bn:max-w-[20ch] lang-bn:text-[clamp(2.4rem,5.4vw,4.6rem)]">
+            {t.home.title}
           </h1>
           <div className="mt-5 flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
             <p className="max-w-[48ch] text-xl">
-              Talukder Foods has made bread, biscuits and snacks since 1981. We
-              are now looking for partners to bring them to more countries.
+              {t.home.intro}
             </p>
             <div className="flex flex-wrap gap-3">
-              <ActionLink href="/products">See our products</ActionLink>
-              <ActionLink href="/contact" tone="outline">
-                Become a partner
+              <ActionLink href={localePath(lang, "/products")}>
+                {t.home.seeProducts}
+              </ActionLink>
+              <ActionLink href={localePath(lang, "/contact")} tone="outline">
+                {t.home.becomePartner}
               </ActionLink>
             </div>
           </div>
@@ -52,7 +41,7 @@ export default function Home() {
                   style={{ "--i": i } as CSSProperties}
                 >
                   <Link
-                    href={`/products#${product.slug}`}
+                    href={localePath(lang, `/products#${product.slug}`)}
                     className="group block"
                   >
                     <Image
@@ -63,7 +52,7 @@ export default function Home() {
                       className="mx-auto h-auto max-h-64 w-full object-contain object-bottom transition-transform duration-200 group-hover:-translate-y-2 motion-reduce:transition-none"
                     />
                     <span className="flex h-16 items-center justify-center text-center text-base leading-tight font-semibold text-white group-hover:underline lg:text-lg">
-                      {product.name}
+                      {lang === "bn" ? product.bangla : product.name}
                     </span>
                   </Link>
                 </li>
@@ -73,13 +62,13 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="on-dark bg-primary text-white">
+      <section className="on-dark pattern bg-primary text-white">
         <div className="page-wrap py-16 md:py-24">
           <h2 className="max-w-[18ch] text-4xl text-butter sm:text-6xl">
-            From one family bakery to our own factory and shops
+            {t.home.historyTitle}
           </h2>
           <ol className="mt-12 grid gap-10 md:grid-cols-3 md:gap-12">
-            {milestones.map(({ year, text }) => (
+            {t.home.milestones.map(({ year, text }) => (
               <li key={year}>
                 <span className="font-heading text-6xl leading-none font-extrabold">
                   {year}
@@ -89,30 +78,30 @@ export default function Home() {
             ))}
           </ol>
           <Link
-            href="/about"
+            href={localePath(lang, "/about")}
             className="mt-12 inline-flex min-h-11 items-center text-xl font-semibold text-butter underline underline-offset-4"
           >
-            Read our story
+            {t.home.readStory}
           </Link>
         </div>
       </section>
 
       <section className="overflow-hidden">
-        <h2 className="sr-only">What we make</h2>
+        <h2 className="sr-only">{t.home.rangeTitle}</h2>
         <div className="grid md:grid-cols-2">
           <Link
-            href="/products#savoury-snacks"
-            className="group on-dark relative flex min-h-[26rem] flex-col overflow-hidden bg-teal p-6 text-white sm:p-10 md:row-span-2 md:min-h-[46rem]"
+            href={localePath(lang, "/products#savoury-snacks")}
+            className="group on-dark pattern flex min-h-[26rem] flex-col overflow-hidden bg-teal p-6 text-white sm:p-10 md:row-span-2 md:min-h-[46rem]"
           >
             <h3 className="text-4xl group-hover:underline sm:text-6xl">
-              Savoury snacks
+              {t.home.snacks.title}
             </h3>
             <p className="mt-3 max-w-[30ch] text-xl">
-              Chanachur, nimok para and chira vhaga, ready for tea time.
+              {t.home.snacks.text}
             </p>
             <Image
               src="/products/nimok-plate.webp"
-              alt="A plate of diamond-cut nimok para"
+              alt={t.home.snacks.alt}
               width={1017}
               height={1000}
               sizes="(min-width: 768px) 46vw, 90vw"
@@ -120,20 +109,20 @@ export default function Home() {
             />
           </Link>
           <Link
-            href="/products#cookies-and-semai"
-            className="group flex flex-col justify-between gap-6 bg-butter p-6 text-primary sm:p-10"
+            href={localePath(lang, "/products#cookies-and-semai")}
+            className="group pattern flex flex-col justify-between gap-6 bg-butter p-6 text-primary sm:p-10"
           >
             <div>
               <h3 className="text-4xl group-hover:underline sm:text-5xl">
-                Lachcha semai
+                {t.home.semai.title}
               </h3>
               <p className="mt-3 max-w-[34ch] text-xl">
-                Fine vermicelli for Eid mornings and everyday desserts.
+                {t.home.semai.text}
               </p>
             </div>
             <Image
               src="/products/semai-bowl.webp"
-              alt="A bowl of semai in milk, topped with nuts"
+              alt={t.home.semai.alt}
               width={1011}
               height={450}
               sizes="(min-width: 768px) 30vw, 80vw"
@@ -141,18 +130,18 @@ export default function Home() {
             />
           </Link>
           <Link
-            href="/products#fair-break-cookies"
-            className="group relative flex min-h-80 flex-col overflow-hidden bg-muted p-6 text-primary sm:p-10"
+            href={localePath(lang, "/products#fair-break-cookies")}
+            className="group pattern flex min-h-80 flex-col overflow-hidden bg-muted p-6 text-primary sm:p-10"
           >
             <h3 className="text-4xl group-hover:underline sm:text-5xl">
-              Cookies
+              {t.home.cookies.title}
             </h3>
             <p className="mt-3 max-w-[20ch] text-xl">
-              Fair Break Cookies, sold by the tub.
+              {t.home.cookies.text}
             </p>
             <Image
               src="/products/cookies-plate.webp"
-              alt="A plate of Fair Break Cookies"
+              alt={t.home.cookies.alt}
               width={997}
               height={1000}
               sizes="(min-width: 768px) 28vw, 60vw"
@@ -162,7 +151,7 @@ export default function Home() {
         </div>
       </section>
 
-      <TradeBand />
+      <TradeBand lang={lang} />
     </>
   );
 }

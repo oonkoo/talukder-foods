@@ -5,6 +5,7 @@
 /* Light-only site. Keep this variant: without it, Tailwind would apply the `dark:`
    classes in shadcn components based on the visitor's OS setting. */
 @custom-variant dark (&:is(.dark *));
+@custom-variant lang-bn (&:lang(bn));
 
 @theme inline {
     --font-heading: var(--font-baloo);
@@ -137,10 +138,56 @@
 }
 
 @layer components {
+  /* The lattice printed on Talukder snack packs, laid faintly over a coloured
+     background. It fades towards the start of the text to keep it readable. */
+  .pattern {
+    position: relative;
+    isolation: isolate;
+  }
+  .pattern::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: var(--pattern-color, #fff);
+    opacity: var(--pattern-opacity, 0.08);
+    mask:
+      url("/pack-lattice.svg") 0 0 / 78px auto,
+      linear-gradient(100deg, rgb(0 0 0 / 0.3) 15%, #000 85%);
+    mask-composite: intersect;
+  }
+  .pattern.bg-butter {
+    --pattern-color: #b97a00;
+    --pattern-opacity: 0.15;
+  }
+  .pattern.bg-primary {
+    --pattern-color: var(--brand-butter);
+    --pattern-opacity: 0.08;
+  }
+  .pattern.bg-red {
+    --pattern-color: #5c0008;
+    --pattern-opacity: 0.17;
+  }
+  .pattern.bg-muted {
+    --pattern-color: var(--primary);
+    --pattern-opacity: 0.06;
+  }
+  /* Runs the pattern up behind the header so the two read as one surface. */
+  .pattern-under-header::before {
+    top: -10rem;
+  }
   .page-wrap {
     width: 100%;
     max-width: 80rem;
     margin-inline: auto;
     padding-inline: clamp(1.25rem, 4vw, 3rem);
   }
+}
+
+/* Bangla vowel signs sit above and below the line, so headings need more room.
+   Outside a layer on purpose, to win over the line height in text-* utilities. */
+:is(h1, h2, h3):lang(bn) {
+  line-height: 1.25;
+  letter-spacing: 0;
 }
