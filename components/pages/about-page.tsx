@@ -3,7 +3,7 @@ import { PersonCard } from "@/components/person-card";
 import { TradeBand } from "@/components/trade-band";
 import { getDictionary } from "@/lib/dictionaries";
 import type { Locale } from "@/lib/i18n";
-import { ceo, leaderPhotos } from "@/lib/site";
+import { md, leaderPhotos } from "@/lib/site";
 
 export function AboutPage({ lang }: { lang: Locale }) {
   const t = getDictionary(lang);
@@ -86,24 +86,24 @@ export function AboutPage({ lang }: { lang: Locale }) {
       <section className="pattern bg-butter text-primary">
         <div className="page-wrap grid gap-10 py-16 md:grid-cols-[1fr_1.6fr] md:gap-16 md:py-24">
           <PersonCard
-            photo={ceo.photo}
-            name={t.about.ceoName}
-            role={t.about.ceoRole}
+            photo={md.photo}
+            name={t.about.mdName}
+            role={t.about.mdRole}
             panel="bg-red"
           >
             <p className="mt-3 flex flex-col items-start text-lg font-semibold">
-              <a className="py-1.5 hover:underline" href={ceo.phoneHref}>
-                {ceo.phone}
+              <a className="py-1.5 hover:underline" href={md.phoneHref}>
+                {md.phone}
               </a>
-              <a className="py-1.5 hover:underline" href={`mailto:${ceo.email}`}>
-                {ceo.email}
+              <a className="py-1.5 hover:underline" href={`mailto:${md.email}`}>
+                {md.email}
               </a>
             </p>
           </PersonCard>
           <div>
-            <h2 className="text-4xl sm:text-5xl">{t.about.ceoTitle}</h2>
+            <h2 className="text-4xl sm:text-5xl">{t.about.mdTitle}</h2>
             <div className="mt-8 flex max-w-[66ch] flex-col gap-5 text-xl leading-relaxed">
-              {t.about.ceo.map((paragraph) => (
+              {t.about.md.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}
             </div>

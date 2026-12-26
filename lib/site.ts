@@ -15,9 +15,9 @@ export const leaderPhotos = [
   { src: "/chairman-golam-faroque-talukder.webp", width: 826, height: 876 },
 ];
 
-export const ceo = {
+export const md = {
   photo: {
-    src: "/ceo-firoz-talukder-shaon.webp",
+    src: "/managing-director-firoz-talukder-shaon.webp",
     width: 826,
     height: 1002,
   },

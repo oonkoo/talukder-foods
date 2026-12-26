@@ -116,8 +116,8 @@ const en = {
         text: "We aim to present products in suitable packaging formats and consider buyer and market requirements when discussing export opportunities.",
       },
     ],
-    ceoTitle: "A message from our CEO",
-    ceo: [
+    mdTitle: "A message from our Managing Director",
+    md: [
       "At Talukder Foods, our journey has always been shaped by the trust of our customers, the dedication of our people, and a passion for making quality bakery and confectionery products. Since 1981, we have continued to grow while staying connected to the values on which our business was built.",
       "As we take the next step towards international markets, we see an opportunity to share the taste and experience of Talukder Foods with customers around the world. We understand that export partnerships are built on more than products alone. They depend on consistent quality, clear communication, reliable supply, and a strong commitment to customer requirements.",
       "Our goal is to work closely with importers, distributors, retailers, and business partners to develop relationships based on trust and mutual growth. We are committed to listening to market needs, improving our products and processes, and exploring opportunities for customised products and packaging where our capabilities allow.",
@@ -127,8 +127,8 @@ const en = {
       { name: "Golam Kuddus Talukder", role: "Founder" },
       { name: "Golam Faroque Talukder", role: "Chairman" },
     ],
-    ceoName: "Firoz Talukder Shaon",
-    ceoRole: "Proprietor and CEO, Talukder Foods",
+    mdName: "Firoz Talukder Shaon",
+    mdRole: "Managing Director, Talukder Foods",
   },
   contact: {
     metaDescription:
@@ -270,8 +270,8 @@ const bn: Dictionary = {
         text: "আমরা উপযুক্ত প্যাকেজিংয়ে পণ্য দেওয়ার চেষ্টা করি এবং রপ্তানির আলোচনায় ক্রেতা ও বাজারের চাহিদা বিবেচনা করি।",
       },
     ],
-    ceoTitle: "প্রধান নির্বাহীর বার্তা",
-    ceo: [
+    mdTitle: "ব্যবস্থাপনা পরিচালকের বার্তা",
+    md: [
       "ক্রেতাদের আস্থা, কর্মীদের নিষ্ঠা এবং মানসম্মত বেকারি ও কনফেকশনারি পণ্য তৈরির ভালোবাসাই সব সময় তালুকদার ফুডসের পথচলাকে গড়ে তুলেছে। যে মূল্যবোধের ওপর আমাদের ব্যবসার শুরু, তার সঙ্গে যুক্ত থেকেই ১৯৮১ সাল থেকে আমরা এগিয়ে চলেছি।",
       "আন্তর্জাতিক বাজারের দিকে পরবর্তী পদক্ষেপ নেওয়ার এই সময়ে আমরা বিশ্বের নানা দেশের ক্রেতাদের কাছে তালুকদার ফুডসের স্বাদ ও অভিজ্ঞতা পৌঁছে দেওয়ার সুযোগ দেখছি। আমরা জানি, রপ্তানির অংশীদারত্ব শুধু পণ্যের ওপর দাঁড়ায় না। এর জন্য চাই একই রকম মান, স্পষ্ট যোগাযোগ, নির্ভরযোগ্য সরবরাহ এবং ক্রেতার চাহিদার প্রতি দৃঢ় অঙ্গীকার।",
       "আমাদের লক্ষ্য আমদানিকারক, পরিবেশক, খুচরা বিক্রেতা ও ব্যবসায়িক অংশীদারদের সঙ্গে ঘনিষ্ঠভাবে কাজ করে আস্থা ও পারস্পরিক উন্নতির সম্পর্ক গড়া। আমরা বাজারের চাহিদা শুনতে, পণ্য ও প্রক্রিয়া উন্নত করতে এবং সামর্থ্য অনুযায়ী বিশেষ পণ্য ও প্যাকেজিংয়ের সুযোগ খুঁজে দেখতে প্রতিশ্রুতিবদ্ধ।",
@@ -281,8 +281,8 @@ const bn: Dictionary = {
       { name: "গোলাম কুদ্দুস তালুকদার", role: "প্রতিষ্ঠাতা" },
       { name: "গোলাম ফারুক তালুকদার", role: "চেয়ারম্যান" },
     ],
-    ceoName: "ফিরোজ তালুকদার শাওন",
-    ceoRole: "স্বত্বাধিকারী ও প্রধান নির্বাহী, তালুকদার ফুডস",
+    mdName: "ফিরোজ তালুকদার শাওন",
+    mdRole: "ব্যবস্থাপনা পরিচালক, তালুকদার ফুডস",
   },
   contact: {
     metaDescription:
