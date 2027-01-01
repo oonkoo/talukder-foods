@@ -12,6 +12,7 @@ const en = {
     home: "Talukder Foods home",
     products: "Products",
     about: "About",
+    career: "Career",
     contact: "Contact",
   },
   address: "Mirpur, Dhaka, Bangladesh",
@@ -130,6 +131,29 @@ const en = {
     mdName: "Firoz Talukder Shaon",
     mdRole: "Managing Director, Talukder Foods",
   },
+  career: {
+    metaDescription:
+      "Jobs at Talukder Foods in Dhaka: accounts, payroll, business intelligence, sales, baking and delivery, with monthly salary ranges.",
+    title: "Work with us",
+    intro:
+      "We have baked for families in Bangladesh since 1981. Find the job that suits your skills, in our office, our bakery, our shops or on the road.",
+    salaryNote:
+      "Salaries are gross monthly pay, with house rent, medical and transport allowances included. Your offer depends on your experience and skills.",
+    needs: "You need:",
+    apply: "Apply",
+    howTitle: "How to apply",
+    howText:
+      "Email us your name, phone number, the job you want and your experience. Attach a CV if you have one. You can also call us.",
+    emailButton: "Email your application",
+    subject: "Job application",
+    body: [
+      "Name:",
+      "Phone number:",
+      "Job:",
+      "Experience:",
+      "When you can start:",
+    ],
+  },
   contact: {
     metaDescription:
       "Contact Talukder Foods in Mirpur, Dhaka, for export, distribution and retail enquiries.",
@@ -166,6 +190,7 @@ const bn: Dictionary = {
     home: "তালুকদার ফুডস হোম",
     products: "পণ্য",
     about: "আমাদের কথা",
+    career: "ক্যারিয়ার",
     contact: "যোগাযোগ",
   },
   address: "মিরপুর, ঢাকা, বাংলাদেশ",
@@ -283,6 +308,29 @@ const bn: Dictionary = {
     ],
     mdName: "ফিরোজ তালুকদার শাওন",
     mdRole: "ব্যবস্থাপনা পরিচালক, তালুকদার ফুডস",
+  },
+  career: {
+    metaDescription:
+      "ঢাকায় তালুকদার ফুডসে চাকরি: হিসাব, পেরোল, বিজনেস ইন্টেলিজেন্স, বিক্রয়, বেকিং ও ডেলিভারি, মাসিক বেতনসহ।",
+    title: "আমাদের সঙ্গে কাজ করুন",
+    intro:
+      "১৯৮১ সাল থেকে আমরা বাংলাদেশের পরিবারের জন্য বেক করছি। অফিস, বেকারি, দোকান বা ডেলিভারিতে আপনার দক্ষতার সঙ্গে মানানসই কাজটি খুঁজে নিন।",
+    salaryNote:
+      "এখানে মাসিক মোট বেতন দেওয়া আছে। বাড়ি ভাড়া, চিকিৎসা ও যাতায়াত ভাতা এর মধ্যেই ধরা। চূড়ান্ত বেতন অভিজ্ঞতা ও দক্ষতার ওপর নির্ভর করবে।",
+    needs: "যা লাগবে:",
+    apply: "আবেদন করুন",
+    howTitle: "যেভাবে আবেদন করবেন",
+    howText:
+      "আপনার নাম, ফোন নম্বর, কোন কাজটি চান এবং আপনার অভিজ্ঞতা লিখে আমাদের ইমেইল করুন। সিভি থাকলে সঙ্গে দিন। চাইলে কলও করতে পারেন।",
+    emailButton: "ইমেইলে আবেদন করুন",
+    subject: "চাকরির আবেদন",
+    body: [
+      "নাম:",
+      "ফোন নম্বর:",
+      "পদ:",
+      "অভিজ্ঞতা:",
+      "কবে থেকে কাজ শুরু করতে পারবেন:",
+    ],
   },
   contact: {
     metaDescription:

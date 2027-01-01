@@ -10,6 +10,7 @@ export function SiteHeader({ lang }: { lang: Locale }) {
   const links = [
     { href: localePath(lang, "/products"), label: nav.products },
     { href: localePath(lang, "/about"), label: nav.about },
+    { href: localePath(lang, "/career"), label: nav.career },
     { href: localePath(lang, "/contact"), label: nav.contact },
   ];
   return (

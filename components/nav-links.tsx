@@ -13,7 +13,7 @@ export function NavLinks({
   const pathname = usePathname();
   return (
     <nav aria-label={navLabel}>
-      <ul className="flex gap-6 text-lg font-semibold sm:gap-8">
+      <ul className="flex justify-between gap-3 text-lg sm:justify-start font-semibold sm:gap-8">
         {links.map(({ href, label }) => (
           <li key={href}>
             <Link

@@ -31,3 +31,18 @@ export function enquiryHref({ enquiry }: Dictionary) {
   const body = encodeURIComponent(enquiry.body.join("\n"));
   return `mailto:${site.email}?subject=${subject}&body=${body}`;
 }
+
+/** Application email with the subject and the details to fill in. */
+export function applyLinks({ brand, career }: Dictionary, job?: string) {
+  const subject = job
+    ? `${career.subject}: ${job} - ${brand}`
+    : `${career.subject} - ${brand}`;
+  const body = career.body
+    .map((line, index) => (index === 2 && job ? `${line} ${job}` : line))
+    .join("\r\n");
+  const [to, su, text] = [site.email, subject, body].map(encodeURIComponent);
+  return {
+    gmail: `https://mail.google.com/mail/?view=cm&fs=1&to=${to}&su=${su}&body=${text}`,
+    mailto: `mailto:${site.email}?subject=${su}&body=${text}`,
+  };
+}
